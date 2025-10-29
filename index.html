@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YAY! It's BOGO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>YAY! It’s BOGO</h1>
+    <div class="hr"></div>
+
+    <!-- TOP: 1 Unit -->
+    <div class="plan" data-plan="1">
+      <div class="plan-head">
+        <span class="radio"><input type="radio" name="unit"></span>
+        <div class="meta">
+          <div class="row-top">
+            <strong>1 Unit</strong>
+            <span class="badge">10% Off</span>
+            <div class="price">
+              <span class="now">$10.00 USD</span>
+              <span class="was">$24.00 USD</span>
+            </div>
+          </div>
+          <div class="sub">Standard Price</div>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="options">
+          <div></div>
+          <div class="head size">Size</div>
+          <div class="head colour">Colour</div>
+
+          <div class="row-label">#1</div>
+          <select class="select-sm">
+            <option>S</option><option>M</option><option>L</option>
+          </select>
+          <select class="select">
+            <option>Black</option><option>White</option><option>Blue</option>
+          </select>
+
+          <div class="row-label">#2</div>
+          <select class="select-sm">
+            <option>S</option><option>M</option><option>L</option>
+          </select>
+          <select class="select">
+            <option>Colour</option><option>Red</option><option>Green</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- MIDDLE: 2 Unit (default open) -->
+    <div class="plan active open" data-plan="2">
+      <span class="popular">MOST POPULAR</span>
+      <div class="plan-head">
+        <span class="radio"><input type="radio" name="unit" checked></span>
+        <div class="meta">
+          <div class="row-top">
+            <strong>2 Unit</strong>
+            <span class="badge badge-20">20% Off</span>
+            <div class="price">
+              <span class="now">$18.00 USD</span>
+              <span class="was">$24.00 USD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="options">
+          <div></div>
+          <div class="head size">Size</div>
+          <div class="head colour">Colour</div>
+
+          <div class="row-label">#1</div>
+          <select class="select-sm">
+            <option>S</option><option>M</option><option>L</option>
+          </select>
+          <select class="select">
+            <option>Black</option><option>White</option><option>Blue</option>
+          </select>
+
+          <div class="row-label">#2</div>
+          <select class="select-sm">
+            <option>S</option><option>M</option><option>L</option>
+          </select>
+          <select class="select">
+            <option>Colour</option><option>Red</option><option>Green</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM: 3 Unit -->
+    <div class="plan" data-plan="3">
+      <div class="plan-head">
+        <span class="radio"><input type="radio" name="unit"></span>
+        <div class="meta">
+          <div class="row-top">
+            <strong>3 Unit</strong>
+            <span class="badge badge-30">30% Off</span>
+            <div class="price">
+              <span class="now">$24.00 USD</span>
+              <span class="was">$24.00 USD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="options">
+          <div></div>
+          <div class="head size">Size</div>
+          <div class="head colour">Colour</div>
+
+          <div class="row-label">#1</div>
+          <select class="select-sm">
+            <option>S</option><option>M</option><option>L</option>
+          </select>
+          <select class="select">
+            <option>Black</option><option>White</option><option>Blue</option>
+          </select>
+
+          <div class="row-label">#2</div>
+          <select class="select-sm">
+            <option>S</option><option>M</option><option>L</option>
+          </select>
+          <select class="select">
+            <option>Colour</option><option>Red</option><option>Green</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div><span class="free">Free Delivery</span><span class="tag">Ragu</span></div>
+      <div class="total">Total : $18.00 USD</div>
+    </div>
+
+    <button class="cta">+&nbsp;&nbsp;Add to Cart</button>
+    <div class="powered">Ⓟ Powered by Pumper</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
